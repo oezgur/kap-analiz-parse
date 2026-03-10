@@ -1,0 +1,5 @@
+veriler/
+env/
+*.pyc
+__pycache__/
+.~lock.*
